@@ -1,0 +1,48 @@
+@use "../base/variables" as v;
+@use "../base/mixins" as m;
+
+.navegacion-principal {
+  display: none;
+
+  @include m.tablet {
+    display: flex;
+    gap: 2rem;
+  }
+
+  a {
+    color: v.$blanco;
+    font-size: 2.2rem;
+    text-decoration: none;
+    padding: 1rem 2rem;
+    display: block;
+
+    &:hover {
+      color: v.$amarillo;
+    }
+  }
+}
+
+.hamburguer-menu {
+  cursor: pointer; /* Add this to make sure it's clickable */
+  @include m.tablet {
+    display: none;
+  }
+}
+
+.navegacion-principal.mostrar {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: v.$verde;
+  padding: 1rem 0;
+  z-index: 1000; /* Add z-index to ensure it's above other content */
+
+  @include m.tablet {
+    position: static;
+    flex-direction: row;
+    padding: 0;
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "test",
+  "version": "1.0.0",
+  "description": "aprendiendo-sass-gulp",
+  "keywords": [
+    "SASS",
+    "NPM",
+    "Gulp"
+  ],
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass --watch src/sass/app.scss:dist/css/app.css",
+    "dev": "gulp"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "autoprefixer": "^10.4.22",
+    "browser-sync": "^3.0.4",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "gulp": "^5.0.1",
+    "gulp-eslint-new": "^2.5.0",
+    "gulp-postcss": "^10.0.0",
+    "gulp-sass": "^6.0.1",
+    "gulp-sourcemaps": "^3.0.0",
+    "postcss": "^8.5.6",
+    "sass": "^1.93.3"
+  }
+}
